@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <unistd.h>
 #include "civetweb.h"
 #include "student.h"
 #include "auth.h"
@@ -181,21 +182,4 @@ static int h_cgpa(struct mg_connection *conn, void *cb) {
     return 200;
 }
 
-/* ---------- main ---------- */
-
-int main(void) {
-    const char *opts[] = {"document_root", "web", "listening_ports", "8080", NULL};
-    struct mg_context *ctx = mg_start(NULL, NULL, opts);
-    if (!ctx) { printf("Server failed to start\n"); return 1; }
-
-    mg_set_request_handler(ctx, "/api/login",          h_login,    NULL);
-    mg_set_request_handler(ctx, "/api/students",       h_students, NULL);
-    mg_set_request_handler(ctx, "/api/student_update", h_update,   NULL);
-    mg_set_request_handler(ctx, "/api/student_delete", h_delete,   NULL);
-    mg_set_request_handler(ctx, "/api/cgpa",           h_cgpa,     NULL);
-
-    printf("CUB UMS running on http://localhost:8080  (press Enter to stop)\n");
-    getchar();
-    mg_stop(ctx);
-    return 0;
-}
+/* ---------- main ----------
