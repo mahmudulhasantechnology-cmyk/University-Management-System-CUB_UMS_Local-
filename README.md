@@ -4,7 +4,7 @@ A fully offline University Management System written in C. It runs a local
 embedded web server (CivetWeb), stores data in a binary file, and uses no
 internet links or external libraries at runtime.
 
-**Student:** Mohsin Mubarok
+**Student:** Group project
 **Course:** (your course name and code)
 **Instructor:** (instructor name)
 
