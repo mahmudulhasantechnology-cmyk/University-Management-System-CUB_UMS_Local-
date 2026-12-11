@@ -1,2 +1,7 @@
+cat > .gitattributes << 'EOF'
 *.h linguist-language=C
 lib/* linguist-vendored
+web/** linguist-vendored
+Dockerfile linguist-vendored
+EOF
+cat .gitattributes
