@@ -10,7 +10,7 @@ internet links or external libraries at runtime.
 
 **Instructor:** Rumaia Rahman Mridula
 
-** Try our project:** https://university-management-system-cub-ums.onrender.com/
+**Try our project:** https://university-management-system-cub-ums.onrender.com/
 ## Features
 - Admin and student login
 - Add, view, edit, delete students (full CRUD)
