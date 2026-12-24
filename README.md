@@ -1,13 +1,13 @@
 # CUB University Management System (CUB_UMS_Local)
 
-# The entire project is written with 100% c , however, GitHub shows  little percentage C++ because we have used Civetweb to add full featured web sarver without overhead runtime.
+
 
 A fully offline University Management System written in C. It runs a local
 embedded web server (CivetWeb), stores data in a binary file, and uses no
 internet links or external libraries at runtime.
 
 **Student:** Group Project 
-**Instructor:** (instructor name)
+**Instructor:** Rumaia Rahman Mridula
 ## Features
 - Admin and student login
 - Add, view, edit, delete students (full CRUD)
