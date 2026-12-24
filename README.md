@@ -7,7 +7,9 @@ embedded web server (CivetWeb), stores data in a binary file, and uses no
 internet links or external libraries at runtime.
 
 **Student:** Group Project 
+
 **Instructor:** Rumaia Rahman Mridula
+
 ** Try our project:** https://university-management-system-cub-ums.onrender.com/
 ## Features
 - Admin and student login
